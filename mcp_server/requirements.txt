@@ -1,0 +1,4 @@
+# The MCP server imports app/store.py directly (stdlib sqlite3 + pydantic),
+# so it needs only the MCP SDK and pydantic — no fastapi, no embeddings.
+mcp>=1.2
+pydantic>=2.6
